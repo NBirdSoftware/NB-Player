@@ -1,0 +1,19 @@
+NB Player Free — version 1.8.0
+Copyright (C) 2026 NB Player contributors
+
+The original NB Player application source code is licensed under the
+GNU General Public License, version 3 only (SPDX: GPL-3.0-only).
+You may redistribute and/or modify it under the terms of that license.
+
+NB Player is distributed without warranty, to the extent permitted by
+applicable law. See LICENSE.txt for the complete GNU GPL version 3.
+
+Third-party components retain their respective copyrights and licenses.
+This grant does not purport to relicense third-party components.
+Original branding and artwork included in the source tree are provided
+under GPL-3.0-only to the extent the project owner has the rights to
+license them, unless explicitly separately marked. This notice does
+not claim trademark registration or grant an endorsement.
+
+This application is intended for lawful playback and capture of media
+the user is authorized to use. No DRM circumvention is intended.
