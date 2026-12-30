@@ -1,0 +1,60 @@
+NB PLAYER — PUBLIC RELEASE GATE
+
+The generated installer is a private candidate, not a license-cleared
+public release. Free distribution also triggers redistribution duties.
+No exact Windows libmpv/FFmpeg DLL or Qt distribution was supplied for
+audit in this workspace. Do not distribute publicly until resolved.
+
+LICENSE AND SOURCE
+[ ] Identify actual provider, version, build configuration and hashes
+    for every bundled binary, including dependent libraries. Run
+    bin\ffmpeg.exe -version and bin\ffmpeg.exe -buildconf and retain
+    output. The installer kit generates native-binary-hashes.txt.
+[ ] Check libmpv build's GPL/LGPL status and exact corresponding source,
+    including dependencies and build scripts. Default mpv is GPLv2+,
+    LGPLv2.1+ only for a build without GPL-only code and compatible deps.
+    https://github.com/mpv-player/mpv/blob/master/Copyright
+[ ] Check FFmpeg GPL/LGPL/nonfree flags and all enabled dependencies.
+    NB Player currently requests libx264/libx265 for some capture modes.
+    Do not assume the supplied FFmpeg is LGPL or redistributable.
+    https://ffmpeg.org/legal.html
+[ ] Assess whether the combined NB Player source must use a GPL-
+    compatible license. Verify the version compatibility of GPL,
+    LGPL, Qt/PySide6 and other components; choose an appropriate
+    license for your own code only after this review.
+    https://doc.qt.io/qtforpython-6/
+[ ] Collect exact license texts, copyright notices, attribution,
+    corresponding source/build scripts and any required source offers
+    or URLs for each redistributed dependency. Satisfy LGPL replacement
+    and other obligations where applicable. Do not rely on generic links.
+[ ] Include all required notices in release-notices and publish any
+    required complete corresponding source for the actual release.
+    Retain the source for every release as required by its licenses.
+[ ] Review redistribution/codec patent considerations and brand/name
+    clearance where relevant. No legal approval is implied by this kit.
+[ ] Ensure authorized non-DRM media use is clear in release notes.
+[ ] Rebuild installer after adding finalized license materials.
+[ ] Scan final files using trusted security tools. Verify SHA256.
+    Never ask people to turn off SmartScreen or antivirus.
+
+CLEAN WINDOWS 10/11 x64 TEST
+[ ] Standard user can install and launch; installer wizard and icon work.
+[ ] Test desktop shortcut, Start menu, and Open with MP4/MKV/MP3.
+[ ] Existing default player remains unchanged unless user chooses.
+[ ] Play video/audio/subtitles, playlist, 4K, resume, mini-player,
+    equalizer, screenshot, fullscreen hide and keyboard controls.
+[ ] Test original-quality extraction using your own test video.
+[ ] Test screen recorder and optional sound input; resolution, performance
+    and device support depend on the PC. No DRM bypass.
+[ ] Uninstall with player closed: shortcuts and registered app removed,
+    personal media and playback history retained.
+[ ] Reinstall after uninstall and verify saved resume state.
+[ ] Confirm no unexpected Python installation is required.
+[ ] Test final release on at least one other Windows PC.
+[ ] Confirm unsigned-app warning limitations and disclose to users.
+
+PUBLICATION
+[ ] Review the actual final source tree, dependencies and installer.
+[ ] Upload final installer, checksum, release notes, all required
+    source/notice materials to GitHub draft release.
+[ ] Publish only once all required steps are complete.

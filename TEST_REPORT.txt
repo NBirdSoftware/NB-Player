@@ -1,0 +1,9 @@
+PASS: 6/6 manifest-generator unit tests using mock PE headers:
+complete package/notice files, exact uninstaller manifest, supported
+types, missing build/dependency, incorrect architecture, invalid PE,
+reserved file conflict. Python syntax check passed.
+
+The Windows binaries, NSIS compiler and Windows desktop are unavailable
+in this environment. The .nsi script has not been compiled or run here.
+The kit must be compiled and tested on Windows. No actual EXE or public
+release is included. The actual binary licenses are not audited.
